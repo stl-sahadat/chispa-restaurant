@@ -22,7 +22,7 @@ All contributors are expected to uphold the project standards defined in [CODE_O
 ## Directory Structure
 
 ```text
-├── .github/           # Issue forms, PR template, and CI workflow
+├── .github/           # Issue forms and pull request template
 ├── app/               # Next.js App Router pages and global styles
 ├── assets/            # README visual previews
 ├── components/        # Storefront UI sections and CRM studio components

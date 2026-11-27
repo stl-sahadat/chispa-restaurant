@@ -53,9 +53,8 @@ npm run build
 ## Repository Structure
 
 ```text
-├── .github/                  # Issue forms, PR template, and CI workflow
-│   ├── ISSUE_TEMPLATE/
-│   └── workflows/
+├── .github/                  # Issue forms and pull request template
+│   └── ISSUE_TEMPLATE/
 ├── app/                      # Next.js App Router pages & Tailwind v4 globals
 │   ├── admin/                # /admin CRM & Content Studio route
 │   ├── catering/             # /catering packages & event enquiry route
