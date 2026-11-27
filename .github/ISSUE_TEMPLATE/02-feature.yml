@@ -1,0 +1,17 @@
+name: Feature Request
+description: Propose a new storefront module, CRM capability, or UI enhancement
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Briefly describe what you would like added and why it helps.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case & Scope
+      description: Explain how restaurant staff or guests would interact with this change.
+    validations:
+      required: false

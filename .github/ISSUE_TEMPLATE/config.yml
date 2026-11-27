@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live Storefront Demo
+    url: https://chispa-restaurant.pages.dev
+    about: Preview the deployed restaurant application
+  - name: Architecture Documentation
+    url: https://github.com/stl-sahadat/chispa-restaurant/blob/main/docs/ARCHITECTURE.md
+    about: Read technical design and architecture notes before opening an issue

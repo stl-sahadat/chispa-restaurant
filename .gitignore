@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build & static export outputs
+.next/
+out/
+
+# Local caches & tooling
+.wrangler/
+.vercel/
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & local secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

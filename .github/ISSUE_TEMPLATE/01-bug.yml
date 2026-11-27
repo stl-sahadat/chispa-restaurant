@@ -1,0 +1,41 @@
+name: Bug Report
+description: Report a bug or visual regression in the storefront or CRM dashboard
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Chispa Taqueria.
+        Please fill out all required sections clearly without sharing personal credentials or private keys.
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: A clear and concise summary of what went wrong.
+      placeholder: Describe the unexpected behaviour...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Exact navigation or interaction steps to trigger the issue.
+      placeholder: |
+        1. Open '/'
+        2. Click 'Order Pickup'
+        3. Observe layout behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      description: Describe what you expected to see instead.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & Device
+      placeholder: e.g. Chrome 130 on Desktop (1440x900) / Mobile (390x844)
+    validations:
+      required: true
